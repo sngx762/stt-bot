@@ -1,0 +1,3 @@
+requests
+faster-whisper
+av==16.1.0
